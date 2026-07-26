@@ -8,7 +8,7 @@ SRC = matrix_sum.c
 all: $(TARGET)
 
 $(TARGET): $(SRC)
-	source /share/cscamp/load_spack.sh
+	source /share/hpc-camp/load_spack.sh
 	spack load openmpi@5.0.10
 	$(CC) $(CFLAGS) -o $(TARGET) $(SRC) -lm -lm
 

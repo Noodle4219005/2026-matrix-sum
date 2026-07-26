@@ -6,7 +6,7 @@
 #SBATCH -N 1
 #SBATCH -n 1 # TODO: you only need to change this value
 
-source /share/cscamp/load_spack.sh
+source /share/hpc-camp/load_spack.sh
 spack load openmpi@5.0.10
 
 nprocs="${SLURM_NTASKS}" # no space here
