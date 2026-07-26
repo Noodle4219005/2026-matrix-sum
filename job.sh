@@ -2,6 +2,7 @@
 #SBATCH --job-name 2026_matrix_sum
 #SBATCH -o matrix_sum.out
 #SBATCH -p camp
+#SBATCH -t 00:04:00
 #SBATCh -c 1
 #SBATCH -N 1
 #SBATCH -n 4 # TODO: you only need to change this value
